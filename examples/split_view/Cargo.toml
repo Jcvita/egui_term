@@ -5,7 +5,11 @@ edition = "2021"
 
 [dependencies]
 egui = { workspace = true }
+<<<<<<< HEAD
 egui_dock = "0.22"
+=======
+egui_dock = "0.20"
+>>>>>>> 31bbc7ab8503c9518fcee5717cfa29011e59f451
 eframe = { workspace = true }
 log = { workspace = true }
 egui_term = { path = "../../" }
