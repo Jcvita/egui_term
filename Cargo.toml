@@ -3,13 +3,8 @@ members = ["examples/*"]
 
 # dependencies that are shared throughout the workspace (mostly for examples)
 [workspace.dependencies]
-<<<<<<< HEAD
 egui = "0.37"
 eframe = { version = "0.37", default-features = false, features = [
-=======
-egui = "0.35"
-eframe = { version = "0.35", default-features = false, features = [
->>>>>>> 31bbc7ab8503c9518fcee5717cfa29011e59f451
     "accesskit",     # Make egui compatible with screen readers. NOTE: adds a lot of dependencies.
     "clipboard",     # Enable OS clipboard copy/paste integration.
     "default_fonts", # Embed the default egui fonts.
